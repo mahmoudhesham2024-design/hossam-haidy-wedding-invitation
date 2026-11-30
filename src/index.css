@@ -1,0 +1,104 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --ivory: #F8F3EA;
+  --cream: #F2E9DC;
+  --gold: #C5A46D;
+  --gold-dark: #9D7E4A;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--ivory);
+}
+
+body {
+  margin: 0;
+  overflow-x: hidden;
+  font-family: 'Montserrat', sans-serif;
+}
+
+html[dir='rtl'] body {
+  font-family: 'Tajawal', sans-serif;
+}
+
+.font-display {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+}
+
+html[dir='rtl'] .font-display {
+  font-family: 'Amiri', Georgia, serif;
+}
+
+.font-couple {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  letter-spacing: 0.04em;
+}
+
+html[dir='rtl'] .font-couple {
+  font-family: 'Amiri', Georgia, serif;
+  letter-spacing: 0;
+}
+
+.paper-grain {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+  opacity: 0.36;
+  background-image:
+    radial-gradient(rgba(197, 164, 109, 0.09) 1px, transparent 0),
+    radial-gradient(rgba(85, 68, 61, 0.04) 1px, transparent 0);
+  background-size: 26px 26px, 16px 16px;
+  background-position: 0 0, 8px 10px;
+}
+
+.floral-blend {
+  mix-blend-mode: multiply;
+  user-select: none;
+  pointer-events: none;
+}
+
+.stationery-card {
+  background: linear-gradient(180deg, rgba(252, 249, 244, 0.98) 0%, rgba(248, 243, 234, 0.98) 100%);
+  border: 1px solid rgba(197, 164, 109, 0.38);
+  box-shadow:
+    0 26px 64px -26px rgba(85, 68, 61, 0.18),
+    0 4px 16px -4px rgba(197, 164, 109, 0.14),
+    inset 0 0 0 7px rgba(252, 249, 244, 0.94),
+    inset 0 0 0 8px rgba(197, 164, 109, 0.28);
+}
+
+.btn-luxury {
+  background: linear-gradient(135deg, #C9A86F 0%, #B49052 50%, #C5A46D 100%);
+  color: #FCF9F4;
+  box-shadow: 0 10px 26px -8px rgba(157, 126, 74, 0.45);
+  transition: transform 0.28s ease, box-shadow 0.28s ease, filter 0.28s ease;
+}
+
+.btn-luxury:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 32px -8px rgba(157, 126, 74, 0.58);
+  filter: brightness(1.04);
+}
+
+input[type='range'].gold-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 3px;
+  border-radius: 999px;
+  background: rgba(197, 164, 109, 0.35);
+  outline: none;
+}
+
+input[type='range'].gold-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--gold-dark);
+  cursor: pointer;
+}
